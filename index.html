@@ -8,7 +8,7 @@
 </head>
 <body>
 <h1>🐍 Snake</h1><audio id="bgm" src="01 - TAKEDOWN (JEONGYEON, JIHYO, CHAEYOUNG).mp3" loop></audio>
-<button onclick="document.getElementById('bgm').play()">▶ Play Music</button>
+<button onclick="document.getElementById('bgm').play()">▶ Play Music</button><script>document.addEventListener('pointerdown',function(){document.getElementById('bgm').play();},{once:true});</script>
 <div id="score">Score: 0</div>
 <canvas id="canvas" width="400" height="400"></canvas>
 <div class="controls">
