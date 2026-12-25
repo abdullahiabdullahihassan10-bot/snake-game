@@ -1,0 +1,12 @@
+{
+  "background_color": "#452b2b",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Snake game",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Snake",
+  "start_url": "/",
+  "theme_color": "#807b7b",
+  "description": "Play snake game"
+}
