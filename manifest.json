@@ -4,9 +4,29 @@
   "display": "standalone",
   "name": "Snake game",
   "orientation": "any",
-  "scope": "/",
+  "scope": "/snake-game/",
   "short_name": "Snake",
-  "start_url": "/",
+  "start_url": "/snake-game/",
   "theme_color": "#807b7b",
-  "description": "Play snake game"
+  "description": "Play snake game",
+  "icons": [
+    {
+      "src": "launchericon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "launchericon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "launchericon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
 }
