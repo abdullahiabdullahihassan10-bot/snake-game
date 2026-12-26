@@ -51,7 +51,7 @@ function tick() {
   snake.unshift(head);
 
   if (head.x === food.x && head.y === food.y) {
-    score++;
+    score++;clearInterval(loopTimer); loopTimer = setInterval(tick, 1000 / Math.min(20, FPS + score));
     placeFood();
   } else {
     snake.pop();
