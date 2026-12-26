@@ -22,10 +22,7 @@ function init() {
 function placeFood() {
   do {
     food = { x: Math.floor(Math.random() * COLS), y: Math.floor(Math.random() * ROWS) };
-  } while (snake.some(function(s) { return s.x === food.x && s.y === food.y; }));
-}
-
-function start() {
+  } while (snake.some(function(s) { return s.x === food.x && s.y === food.y; }));food.golden = Math.random() < 0.2clearInterval start() {
   if (loopTimer) clearInterval(loopTimer);
   init();
   phase     = 'running';
@@ -51,8 +48,8 @@ function tick() {
   snake.unshift(head);
 
   if (head.x === food.x && head.y === food.y) {
-    score++;clearInterval(loopTimer); loopTimer = setInterval(tick, 1000 / Math.min(20, FPS + score));
-    placeFood();
+    if (food.golden) { score += 5; } else { score++; }clearInterval(loopTimer); loopTimer = setInterval(tick, 1000 / Math.min(20, FPS + score));
+    clearInterval();
   } else {
     snake.pop();
   }
