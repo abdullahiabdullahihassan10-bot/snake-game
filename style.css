@@ -14,4 +14,4 @@ canvas {
   /* Pixel-perfect scaling — no blurry edges */
   image-rendering: pixelated;
   image-rendering: crisp-edges;
-}
+}#musicBtn{position:fixed;top:10px;right:10px;z-index:9999;padding:8px 12px;font-size:18px;border-radius:20px;border:none;background:white;}
