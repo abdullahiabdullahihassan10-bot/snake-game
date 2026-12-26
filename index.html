@@ -8,7 +8,8 @@
 </head>
 <body>
 <audio id="bgm" src="01 - TAKEDOWN (JEONGYEON, JIHYO, CHAEYOUNG).mp3" loop></audio>
-<button onclick="document.getElementById('bgm').play()">▶ Play Music</button><script>document.addEventListener('pointerdown',function(){document.getElementById('bgm').play();},{once:true});</script>
+<button id="musicBtn" onclick="toggleMusic()">🎵</button>
+<script>function toggleMusic(){var a=document.getElementById('bgm');if(a.paused){a.play();}else{a.pause();}}</script>
 <div id="score">Score: 0</div>
 <canvas id="canvas" width="400" height="400"></canvas>
 <div class="controls">
