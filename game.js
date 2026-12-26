@@ -15,7 +15,7 @@ function init() {
   snake   = [{ x: 10, y: 10 }, { x: 9, y: 10 }, { x: 8, y: 10 }];
   dir     = { x: 1, y: 0 };
   nextDir = { x: 1, y: 0 };
-  score   = 0;
+  score   = 0;best = Number(localStorage.getItem('snakeBest') || 0);
   placeFood();
 }
 
@@ -42,7 +42,7 @@ function tick() {
 
   if (snake.some(function(s) { return s.x === head.x && s.y === head.y; })) {
     phase = 'dead';
-    best  = Math.max(best, score);
+    best  = Math.max(best, score);localStorage.setItem('snakeBest', best);
     clearInterval(loopTimer);
     draw();
     return;
