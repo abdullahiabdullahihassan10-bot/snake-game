@@ -5,8 +5,8 @@ var canvas = document.getElementById('canvas');
 var ctx    = canvas.getContext('2d');
 
 var COLORS = {
-  bg:        '#1a1a2e',
-  grid:      '#16213e',
+  bg: '#2a0a4a',
+  grid:      '#3a1160',
   snakeHead: '#56ef83',
   snakeBody: '#2ecc71',
   food:      '#e74c3c',
