@@ -38,7 +38,7 @@ function draw() {
   }
 
   // Food (circle)
-  ctx.fillStyle = COLORS.food;
+  ctx.fillStyle = food.golden ? '#FFD700' : COLORS.food;
   ctx.beginPath();
   ctx.arc(food.x * CELL + CELL / 2, food.y * CELL + CELL / 2, CELL / 2 - 2, 0, Math.PI * 2);
   ctx.fill();
